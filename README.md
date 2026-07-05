@@ -1,8 +1,10 @@
 ## SuperTuxKart's media by ZAQraven 
 
+Before git cloning, install 'git-lfs' is advised (just in case).
+
 Inside the blend's file, their texture and animation are nondestructive.
 
-The addons of Blender I use are guaranteed 100% free. Some addons can be obtained from an extension for easier access.
+The Blender add-ons I use are 100% free. Some addons can be obtained from an extension for easier access.
 
 Here's the addon I listed:
 - Ucupaint 
@@ -18,4 +20,4 @@ Here's the addon I listed:
 - Game Rig Tool (https://toshicg.gumroad.com/l/game_rig_tools)
 
 
-Consider donate at https://ko-fi.com/zaqraven99 to keep us motivated.
+Consider donating at https://ko-fi.com/zaqraven99 to keep us motivated.
