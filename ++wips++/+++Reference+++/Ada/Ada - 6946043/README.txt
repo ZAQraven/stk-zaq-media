@@ -1,0 +1,4 @@
+Ada by ntios on Thingiverse: https://www.thingiverse.com/thing:6946043
+
+Summary:
+Ada from the tale "Ada and Zangemann"https://fsfe.org/activities/ada-zangemann/index.en.htmlby Matthias Kirschner and Sandra BrandstätterThe model was made using the image from here:https://fsfe.org/contribute/spreadtheword.en.html#childrensbookAuthor: Sandra Brandstätterand putting it in the "Image to 3D Model" from makerlab (you'll need a free account there):https://makerworld.com/en/makerlab The model has a cavity for a NFC chip taken from a "Creative Tonie" so you can use the model to play the Audio Book from "Ada and Zangemann" on your Toniebox.The base has two holes for magnets (also taken from the Creative Tonie) 
