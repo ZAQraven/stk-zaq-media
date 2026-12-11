@@ -20,4 +20,4 @@ Here's the addon I listed:
 - Game Rig Tool (https://toshicg.gumroad.com/l/game_rig_tools)
 
 
-Consider donating at https://ko-fi.com/zaqraven99 to keep us motivated.
+Consider donating at https://patreon.com/SuperTuxKart to keep us motivated.
